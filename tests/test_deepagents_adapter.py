@@ -1,4 +1,4 @@
-# Daily update: 2026-12-23
+# Daily update: 2026-12-24
 from pathlib import Path
 
 from app.agents.deepagents_adapter import DeepAgentsResearchHarness
